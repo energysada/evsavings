@@ -105,19 +105,19 @@ const SHARED = (function(){
     "Wisconsin":18.39,"Wyoming":13.91
   };
 
-  // AAA state averages, updated December 15, 2026
+  // AAA state averages, updated December 16, 2026
   const gasPrices = {
-    "National":3.417,"Alabama":3.111,"Alaska":3.939,"Arizona":3.615,"Arkansas":2.921,
-    "California":5.213,"Colorado":3.079,"Connecticut":3.585,"Delaware":3.275,"District of Columbia":3.879,
-    "Florida":3.304,"Georgia":2.925,"Hawaii":5.524,"Idaho":3.257,"Illinois":3.610,
-    "Indiana":3.415,"Iowa":2.976,"Kansas":3.032,"Kentucky":3.083,"Louisiana":3.046,
-    "Maine":3.466,"Maryland":3.345,"Massachusetts":3.488,"Michigan":3.522,"Minnesota":3.096,
-    "Mississippi":3.146,"Missouri":2.986,"Montana":3.305,"Nebraska":3.101,"Nevada":4.372,
-    "New Hampshire":3.461,"New Jersey":3.504,"New Mexico":3.213,"New York":3.724,"North Carolina":3.188,
-    "North Dakota":3.106,"Ohio":2.837,"Oklahoma":2.865,"Oregon":3.862,"Pennsylvania":3.745,
-    "Rhode Island":3.399,"South Carolina":3.135,"South Dakota":2.998,"Tennessee":3.077,"Texas":2.942,
-    "Utah":3.263,"Vermont":3.649,"Virginia":3.365,"Washington":4.225,"West Virginia":3.395,
-    "Wisconsin":3.056,"Wyoming":3.330
+    "National":3.397,"Alabama":3.099,"Alaska":3.940,"Arizona":3.585,"Arkansas":2.938,
+    "California":5.192,"Colorado":3.052,"Connecticut":3.574,"Delaware":3.278,"District of Columbia":3.885,
+    "Florida":3.314,"Georgia":2.918,"Hawaii":5.538,"Idaho":3.245,"Illinois":3.591,
+    "Indiana":3.370,"Iowa":2.958,"Kansas":3.021,"Kentucky":3.053,"Louisiana":3.034,
+    "Maine":3.448,"Maryland":3.337,"Massachusetts":3.472,"Michigan":3.479,"Minnesota":3.078,
+    "Mississippi":3.131,"Missouri":2.984,"Montana":3.301,"Nebraska":3.130,"Nevada":4.340,
+    "New Hampshire":3.444,"New Jersey":3.482,"New Mexico":3.183,"New York":3.703,"North Carolina":3.170,
+    "North Dakota":3.105,"Ohio":2.796,"Oklahoma":2.853,"Oregon":3.845,"Pennsylvania":3.727,
+    "Rhode Island":3.378,"South Carolina":3.118,"South Dakota":3.017,"Tennessee":3.054,"Texas":2.943,
+    "Utah":3.227,"Vermont":3.633,"Virginia":3.352,"Washington":4.201,"West Virginia":3.382,
+    "Wisconsin":3.047,"Wyoming":3.338
   };
 
   const stateAbbr = {Alabama:"AL",Alaska:"AK",Arizona:"AZ",Arkansas:"AR",California:"CA",Colorado:"CO",Connecticut:"CT",Delaware:"DE","District of Columbia":"DC",Florida:"FL",Georgia:"GA",Hawaii:"HI",Idaho:"ID",Illinois:"IL",Indiana:"IN",Iowa:"IA",Kansas:"KS",Kentucky:"KY",Louisiana:"LA",Maine:"ME",Maryland:"MD",Massachusetts:"MA",Michigan:"MI",Minnesota:"MN",Mississippi:"MS",Missouri:"MO",Montana:"MT",Nebraska:"NE",Nevada:"NV","New Hampshire":"NH","New Jersey":"NJ","New Mexico":"NM","New York":"NY","North Carolina":"NC","North Dakota":"ND",Ohio:"OH",Oklahoma:"OK",Oregon:"OR",Pennsylvania:"PA","Rhode Island":"RI","South Carolina":"SC","South Dakota":"SD",Tennessee:"TN",Texas:"TX",Utah:"UT",Vermont:"VT",Virginia:"VA",Washington:"WA","West Virginia":"WV",Wisconsin:"WI",Wyoming:"WY"};
@@ -181,7 +181,7 @@ const SHARED = (function(){
   ];
 
   // Peak 2022 scenario
-  const PEAK_NATL = 5.03, CURR_NATL = 3.417;
+  const PEAK_NATL = 5.03, CURR_NATL = 3.397;
   const peak2022 = {California:6.44,Washington:5.56,Oregon:5.55,Hawaii:5.62,
     Nevada:5.65,Alaska:5.61,Illinois:5.56,Michigan:5.22,Indiana:5.22,"New York":5.05};
 
