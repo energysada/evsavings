@@ -383,19 +383,19 @@ a{color:inherit;text-decoration:none}
     <div class="section-card-body">
       <div style="text-align:center;margin-bottom:14px">
         <span style="display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:12px;font-weight:700;padding:6px 16px;border-radius:20px;letter-spacing:0.4px">
-          ⛽ Gas prices &middot; AAA &middot; last updated <span id="gas-updated-date">December 18, 2026</span> &middot; auto-refreshed daily
+          ⛽ Gas prices &middot; AAA &middot; last updated <span id="gas-updated-date">December 19, 2026</span> &middot; auto-refreshed daily
         </span>
       </div>
       <p style="color:#666;text-align:center;margin-bottom:8px;font-size:15px;max-width:760px;margin-left:auto;margin-right:auto">
         The <strong>"e-gallon"</strong> is the cost of charging an EV to drive the same distance as one gallon of gas.
         Each state shows what an EV <strong>saves you per gallon-equivalent</strong> vs the local pump — click any state for the full breakdown.
       </p>
-      <p style="color:#999;text-align:center;margin-bottom:16px;font-size:12px">Calculated using Hyundai Kona Electric (27 kWh/100mi) vs Kona gas (3.2 gal/100mi) · EIA electricity rates · <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">AAA gas prices (December 18, 2026)</a></p>
+      <p style="color:#999;text-align:center;margin-bottom:16px;font-size:12px">Calculated using Hyundai Kona Electric (27 kWh/100mi) vs Kona gas (3.2 gal/100mi) · EIA electricity rates · <a href="https://gasprices.aaa.com/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">AAA gas prices (December 19, 2026)</a></p>
 
       <!-- Scenario toggle -->
       <div style="display:flex;justify-content:center;gap:0;margin-bottom:14px;flex-wrap:wrap">
         <div class="ctrl-toggle" id="scenarioToggle">
-          <button class="scenario-btn active" data-scenario="current">📊 Today ($3.36 nat'l avg)</button>
+          <button class="scenario-btn active" data-scenario="current">📊 Today ($3.35 nat'l avg)</button>
           <button class="scenario-btn" data-scenario="peak2022">🚨 If Gas Hits 2022 Peak ($5.03 nat'l avg)</button>
         </div>
       </div>
@@ -863,7 +863,7 @@ a{color:inherit;text-decoration:none}
 <section class="methodology">
   <div class="methodology-inner">
     <h3>Data & Methodology</h3>
-    <p><strong>Gas prices:</strong> <a href="https://gasprices.aaa.com/state-gas-price-averages/" target="_blank" rel="noopener">AAA state-level averages</a>, updated December 18, 2026. National average: $3.36/gallon.</p>
+    <p><strong>Gas prices:</strong> <a href="https://gasprices.aaa.com/state-gas-price-averages/" target="_blank" rel="noopener">AAA state-level averages</a>, updated December 19, 2026. National average: $3.35/gallon.</p>
     <p><strong>Electricity rates:</strong> <a href="https://www.eia.gov/electricity/monthly/epm_table_5_6_a.html" target="_blank" rel="noopener">U.S. Energy Information Administration (EIA)</a> residential electricity prices by state.</p>
     <p><strong>Vehicle efficiency:</strong> <a href="https://www.fueleconomy.gov/" target="_blank" rel="noopener">EPA fuel economy ratings</a> (kWh/100mi for EVs, gal/100mi for gas). EPA range data from manufacturer specs.</p>
     <p><strong>E-gallon data:</strong> <a href="https://yaleclimateconnections.org/" target="_blank" rel="noopener">Yale Climate Connections</a> / EIA / FuelEconomy.gov, January 2026. Based on 2025 Hyundai Kona Electric vs 2025 Hyundai Kona gas.</p>
@@ -1016,25 +1016,25 @@ const electricityPrices = [
   {state:"Wyoming",price:13.91}
 ];
 
-// Gas prices: AAA state averages, updated December 18, 2026
+// Gas prices: AAA state averages, updated December 19, 2026
 const gasPrices = [
-  {state:"National",price:3.360},{state:"Alabama",price:3.058},{state:"Alaska",price:3.892},
-  {state:"Arizona",price:3.522},{state:"Arkansas",price:2.942},{state:"California",price:5.150},
-  {state:"Colorado",price:2.974},{state:"Connecticut",price:3.516},{state:"Delaware",price:3.216},
-  {state:"District of Columbia",price:3.832},{state:"Florida",price:3.333},{state:"Georgia",price:2.878},
-  {state:"Hawaii",price:5.526},{state:"Idaho",price:3.173},{state:"Illinois",price:3.577},
-  {state:"Indiana",price:3.414},{state:"Iowa",price:2.906},{state:"Kansas",price:2.988},
-  {state:"Kentucky",price:2.978},{state:"Louisiana",price:3.019},{state:"Maine",price:3.399},
-  {state:"Maryland",price:3.280},{state:"Massachusetts",price:3.417},{state:"Michigan",price:3.391},
-  {state:"Minnesota",price:3.031},{state:"Mississippi",price:3.090},{state:"Missouri",price:2.955},
-  {state:"Montana",price:3.283},{state:"Nebraska",price:3.155},{state:"Nevada",price:4.250},
-  {state:"New Hampshire",price:3.393},{state:"New Jersey",price:3.435},{state:"New Mexico",price:3.148},
-  {state:"New York",price:3.646},{state:"North Carolina",price:3.187},{state:"North Dakota",price:3.051},
-  {state:"Ohio",price:2.689},{state:"Oklahoma",price:2.822},{state:"Oregon",price:3.779},
-  {state:"Pennsylvania",price:3.674},{state:"Rhode Island",price:3.353},{state:"South Carolina",price:3.078},
-  {state:"South Dakota",price:3.009},{state:"Tennessee",price:3.036},{state:"Texas",price:2.942},
-  {state:"Utah",price:3.138},{state:"Vermont",price:3.585},{state:"Virginia",price:3.311},
-  {state:"Washington",price:4.139},{state:"West Virginia",price:3.333},{state:"Wisconsin",price:3.002},
+  {state:"National",price:3.349},{state:"Alabama",price:3.046},{state:"Alaska",price:3.886},
+  {state:"Arizona",price:3.513},{state:"Arkansas",price:2.929},{state:"California",price:5.152},
+  {state:"Colorado",price:2.966},{state:"Connecticut",price:3.508},{state:"Delaware",price:3.215},
+  {state:"District of Columbia",price:3.831},{state:"Florida",price:3.294},{state:"Georgia",price:2.866},
+  {state:"Hawaii",price:5.513},{state:"Idaho",price:3.157},{state:"Illinois",price:3.580},
+  {state:"Indiana",price:3.476},{state:"Iowa",price:2.888},{state:"Kansas",price:2.977},
+  {state:"Kentucky",price:2.955},{state:"Louisiana",price:3.007},{state:"Maine",price:3.389},
+  {state:"Maryland",price:3.277},{state:"Massachusetts",price:3.411},{state:"Michigan",price:3.372},
+  {state:"Minnesota",price:3.020},{state:"Mississippi",price:3.080},{state:"Missouri",price:2.944},
+  {state:"Montana",price:3.279},{state:"Nebraska",price:3.126},{state:"Nevada",price:4.245},
+  {state:"New Hampshire",price:3.378},{state:"New Jersey",price:3.425},{state:"New Mexico",price:3.115},
+  {state:"New York",price:3.632},{state:"North Carolina",price:3.171},{state:"North Dakota",price:3.039},
+  {state:"Ohio",price:2.659},{state:"Oklahoma",price:2.808},{state:"Oregon",price:3.763},
+  {state:"Pennsylvania",price:3.659},{state:"Rhode Island",price:3.344},{state:"South Carolina",price:3.063},
+  {state:"South Dakota",price:2.991},{state:"Tennessee",price:3.033},{state:"Texas",price:2.931},
+  {state:"Utah",price:3.115},{state:"Vermont",price:3.578},{state:"Virginia",price:3.300},
+  {state:"Washington",price:4.128},{state:"West Virginia",price:3.316},{state:"Wisconsin",price:2.992},
   {state:"Wyoming",price:3.274}
 ];
 
@@ -2085,10 +2085,10 @@ if (maintCityHwyEl) {
 
 // ============== SCENARIO MULTIPLIER ==============
 // Today: actual current AAA prices
-// Peak 2022: scale all states by 5.03/3.360 = 1.497x (national peak ratio)
+// Peak 2022: scale all states by 5.03/3.349 = 1.502x (national peak ratio)
 let gasPriceScenario = 'current';
 const PEAK_2022_NATIONAL = 5.03;
-const CURRENT_NATIONAL = 3.360;
+const CURRENT_NATIONAL = 3.349;
 // Confirmed state peaks from June 2022 (where available)
 const peak2022Override = {
   'California': 6.44,
